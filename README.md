@@ -1,4 +1,4 @@
-# 🔍 Re-Code
+# Re-Code
 
 **Re-Code** is a free, open-source CLI tool that reviews your code — checking syntax, style, and conventions across multiple programming languages. No accounts, no AI, no limits. Just run it and get clean, actionable feedback.
 
